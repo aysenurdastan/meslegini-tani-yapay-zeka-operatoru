@@ -1,0 +1,308 @@
+{
+  "surum": "1.0.0",
+  "kesif_kartlari": [
+    {
+      "id": "veri-temizleme",
+      "kategori": "Veri Temizleme",
+      "baslik": "Veri Temizleme ve Hazırlama",
+      "kisa_ozet": "Yapay zekanın doğru karar verebilmesi için ham verilerdeki hataları, eksikleri ve tekrarları ayıklama işidir.",
+      "ne_yapar": "Tablolardaki bozuk kayıtları tespit eder, yanlış etiketlenmiş örnekleri düzeltir ve veriyi yapay zekanın güvenle öğrenebileceği düzenli hale getirir.",
+      "gunluk_senaryo": "Bir online marketin öneri sistemi sabah saatlerinde bebek bezi alanlara motor yağı önermeye başlar. Operatör son yüklenen ürün listesini inceler ve binlerce ürünün kategori sütununun kaydığını fark edip veri setini temizleyerek sistemi normale döndürür.",
+      "kullanilan_araclar": [
+        "Görsel Veri Kalite Panelleri",
+        "Etiketleme ve Ayıklama Arayüzleri",
+        "Akıllı Tablo Filtreleri"
+      ],
+      "kazanilan_beceriler": [
+        "Dikkatli veri analizi",
+        "Tutarsızlık yakalama",
+        "Standart veri hazırlama"
+      ],
+      "mini_gorev_id": "gorev-veri-temizleme"
+    },
+    {
+      "id": "model-izleme",
+      "kategori": "Model İzleme",
+      "baslik": "Model Performansı ve Sapma İzleme",
+      "kisa_ozet": "Canlıda çalışan yapay zekanın zamanla yanılmaya başlayıp başlamadığını gösterge panellerinden takip etme işidir.",
+      "ne_yapar": "Doğruluk oranlarını, yanıt sürelerini ve uyarı grafiklerini izler; gerçek hayat koşulları değiştiğinde düşen performansı erkenden yakalayıp müdahale eder.",
+      "gunluk_senaryo": "Şehir içi kargo teslimat süresini tahmin eden yapay zeka, yoğun kar yağışı ve indirim haftası başlayınca 30 dakikalık teslimatları bile 10 dakika göstermeye başlar. Operatör paneldeki hata artış alarmını görür, güvenli yedek tahmini devreye alır ve güncel hava verisiyle yenileme sürecini başlatır.",
+      "kullanilan_araclar": [
+        "Canlı Performans Gösterge Paneli",
+        "Hata ve Sapma Uyarı Sistemi",
+        "Yedek Kural (Fallback) Anahtarı"
+      ],
+      "kazanilan_beceriler": [
+        "Grafik ve metrik okuma",
+        "Kriz anında hızlı karar alma",
+        "Süreklilik yönetimi"
+      ],
+      "mini_gorev_id": "gorev-model-izleme"
+    },
+    {
+      "id": "prompt-denetimi",
+      "kategori": "Prompt Denetimi",
+      "baslik": "Prompt Tasarımı ve Yanıt Denetimi",
+      "kisa_ozet": "Yapay zekaya verilen talimatları netleştirerek yanlış, uydurma veya kurum diline aykırı cevaplar üretmesini önleme işidir.",
+      "ne_yapar": "Sohbet ve metin asistanlarının çalışma kurallarını yazar, uç sorularda sistemi test eder ve yapay zekanın emin olmadığı konularda bilgi uydurmasını engeller.",
+      "gunluk_senaryo": "Üniversitenin aday tanıtım asistanı, rehberde yer almayan bir burs sorusuna kendi kendine 'Tüm öğrencilere aylık nakit burs verilir' diye uydurma yanıt üretir. Operatör sistem talimatını günceller ve asistanı yalnızca resmi kılavuzdaki bilgileri kullanacak şekilde sınırlandırır.",
+      "kullanilan_araclar": [
+        "Prompt Test Atölyesi",
+        "Yanıt Kalite Kontrol Listesi",
+        "Kaynak Doğrulama Ekranı"
+      ],
+      "kazanilan_beceriler": [
+        "Net yönerge yazımı",
+        "Uydurma bilgi (halüsinasyon) tespiti",
+        "İletişim ve kalite denetimi"
+      ],
+      "mini_gorev_id": "gorev-prompt-denetimi"
+    },
+    {
+      "id": "veri-guvenligi-etik",
+      "kategori": "Veri Güvenliği/Etik",
+      "baslik": "Veri Güvenliği ve Etik Kontrol",
+      "kisa_ozet": "Yapay zeka sistemlerinde kişisel verilerin sızmasını önleme ve herkes için adil, tarafsız kararlar üretilmesini sağlama işidir.",
+      "ne_yapar": "Eğitim ve sohbet verilerindeki özel bilgileri maskeler, KVKK kurallarına uyumu denetler ve yapay zekanın belirli gruplara karşı önyargılı davranıp davranmadığını test eder.",
+      "gunluk_senaryo": "Müşteri destek kayıtlarıyla eğitilecek bir yapay zeka projesinde, konuşma dökümlerinin içinde gerçek telefon numaraları ve T.C. kimlik bilgilerinin açıkça durduğu fark edilir. Operatör veri aktarımını durdurur, kişisel bilgileri otomatik maskeleme adımından geçirir ve güvenli veri setini onaylar.",
+      "kullanilan_araclar": [
+        "Kişisel Veri Maskeleme Aracı",
+        "Adillik ve Önyargı Test Paneli",
+        "KVKK Uyum Kontrol Listesi"
+      ],
+      "kazanilan_beceriler": [
+        "Veri gizliliği bilinci",
+        "Etik risk analizi",
+        "Mevzuat ve güvenlik takibi"
+      ],
+      "mini_gorev_id": "gorev-veri-guvenligi-etik"
+    }
+  ],
+  "mini_gorevler": [
+    {
+      "id": "gorev-veri-temizleme",
+      "kart_id": "veri-temizleme",
+      "baslik": "Dene ve Gör: Bozuk Sipariş Verisini Kurtar",
+      "tahmini_sure_dk": 3,
+      "zorluk": "Başlangıç",
+      "senaryo": "Bir mağazanın iade tahmin yapay zekasına yüklenecek 4 satırlık örnek müşteri tablosunu inceliyorsun. Tabloda aynı siparişin iki kez yazıldığını, bir ürün fiyatının '-450 TL' göründüğünü ve kategori alanında 'Ayakkabı' yerine '???' yazdığını fark ettin.",
+      "veri_ornegi": [
+        "Sipariş #104 | Kategori: Spor Ayakkabı | Tutar: 1.250 TL | Durum: Normal",
+        "Sipariş #104 | Kategori: Spor Ayakkabı | Tutar: 1.250 TL | Durum: Tekrar Kayıt",
+        "Sipariş #105 | Kategori: ??? | Tutar: -450 TL | Durum: Hatalı Veri"
+      ],
+      "soru": "Yapay Zeka Operatörü olarak bu tabloyu modele vermeden önce en doğru hamlen ne olur?",
+      "secenekler": [
+        {
+          "id": "A",
+          "metin": "Hiç dokunmadan tüm tabloyu yüklerim; yapay zeka hatalı satırları kendisi anlar.",
+          "puan": 0,
+          "dogru_mu": false,
+          "geri_bildirim": "Yapay zeka bozuk veriyi 'doğru kural' sanarak öğrenir. Eksi fiyatlar ve tekrar kayıtlar tahminleri ciddi şekilde bozar.",
+          "operator_ipucu": "Temel kural: Hatalı veri girerse hatalı karar çıkar. Ham veri kontrolsüz yüklenmez."
+        },
+        {
+          "id": "B",
+          "metin": "Orijinal dosyanın yedeğini alır, tekrar eden satırı tekilleştirir ve hatalı fiyat/kategori satırını düzeltme kuyruğuna ayırırım.",
+          "puan": 100,
+          "dogru_mu": true,
+          "geri_bildirim": "Harika karar! Hem orijinal kaydı korudun hem de modelin yalnızca temiz ve tutarlı veriden öğrenmesini sağladın.",
+          "operator_ipucu": "İyi bir operatör her zaman ham veriyi yedekler, tekrarları temizler ve mantık dışı değerleri filtreler."
+        },
+        {
+          "id": "C",
+          "metin": "Rastgele yeni sayılar ve kategoriler yazarak boşlukları hızlıca doldururum.",
+          "puan": 20,
+          "dogru_mu": false,
+          "geri_bildirim": "Sorunu fark etmen güzel ancak rastgele uydurulan veriler gerçeği yansıtmadığı için modeli yanlış yönlendirir.",
+          "operator_ipucu": "Eksik veriler uydurma değerlerle değil, doğrulanmış kaynaklarla tamamlanır veya güvenli biçimde dışarıda bırakılır."
+        }
+      ]
+    },
+    {
+      "id": "gorev-model-izleme",
+      "kart_id": "model-izleme",
+      "baslik": "Dene ve Gör: Canlı Panelde Kriz Alarmı",
+      "tahmini_sure_dk": 3,
+      "zorluk": "Başlangıç",
+      "senaryo": "Yemek teslimat süresini tahmin eden yapay zeka normalde %94 doğrulukla çalışıyor. Bugün büyük bir maç akşamı ve sağanak yağmur başladı. İzleme ekranında son 30 dakikada doğruluk oranının %61'e düştüğünü ve müşteri şikayetlerinin arttığını görüyorsun.",
+      "veri_ornegi": [
+        "09:00 - 18:00 | Ortalama Doğruluk: %94 | Gecikme Sapması: ±3 dk (Normal)",
+        "18:00 - 19:00 | Ortalama Doğruluk: %78 | Gecikme Sapması: ±14 dk (Uyarı)",
+        "19:00 - 19:30 | Ortalama Doğruluk: %61 | Gecikme Sapması: ±28 dk (Kritik Alarm)"
+      ],
+      "soru": "Canlı sistemi izleyen operatör olarak ilk adımın ne olmalı?",
+      "secenekler": [
+        {
+          "id": "A",
+          "metin": "Güvenli yedek kuralı (yağışlı yoğun saat tampon süresini) devreye alır, sapma raporunu teknik ekibe iletirim.",
+          "puan": 100,
+          "dogru_mu": true,
+          "geri_bildirim": "Tam isabet! Önce müşterilerin yanlış süre görmesini durdurdun, ardından modelin güncel koşullarla iyileştirilmesi için kayıt açtın.",
+          "operator_ipucu": "Canlı krizlerde önce kullanıcı etkisi güvenli yedekle (fallback) durdurulur, sonra kök neden analiz edilir."
+        },
+        {
+          "id": "B",
+          "metin": "Yarın sabaha kadar beklerim; yağmur durunca grafikler kendiliğinden düzelir.",
+          "puan": 0,
+          "dogru_mu": false,
+          "geri_bildirim": "Beklemek binlerce müşteriye yanlış teslimat sözü verilmesine ve ciddi güven kaybına yol açar.",
+          "operator_ipucu": "Kritik eşik aşıldığında pasif kalınmaz; izleme panelinin amacı anında müdahale etmektir."
+        },
+        {
+          "id": "C",
+          "metin": "Uyarı bildirimlerini kapatırım ki ekranda sürekli kırmızı alarm çıkmasın.",
+          "puan": 0,
+          "dogru_mu": false,
+          "geri_bildirim": "Alarmı kapatmak sorunu çözmez, aksine sistemin kontrolsüz kalmasına neden olur.",
+          "operator_ipucu": "Alarmlar operatörün erken uyarı radarıdır; susturulmaz, aksiyona dönüştürülür."
+        }
+      ]
+    },
+    {
+      "id": "gorev-prompt-denetimi",
+      "kart_id": "prompt-denetimi",
+      "baslik": "Dene ve Gör: Uydurma Yanıtı Yakala",
+      "tahmini_sure_dk": 3,
+      "zorluk": "Başlangıç",
+      "senaryo": "Belediyenin vatandaş bilgilendirme asistanını test ediyorsun. Resmi belgede yalnızca hafta içi 08:30-17:30 çalışma saatleri yazıyor. Ancak test sorusunda 'Cumartesi açık mı?' diye sorduğunda asistan kendinden emin şekilde 'Evet, Cumartesi 10:00-15:00 arası açıktır' cevabını uyduruyor.",
+      "veri_ornegi": [
+        "Resmi Belge: 'Hizmet binamız hafta içi 08:30 - 17:30 saatleri arasında açıktır.'",
+        "Vatandaş Sorusu: 'Cumartesi günü işlem yapabilir miyim?'",
+        "Asistanın Hatalı Yanıtı: 'Evet, Cumartesi günleri 10:00 - 15:00 arası hizmet verilmektedir.'"
+      ],
+      "soru": "Asistanın bilgi uydurmasını engellemek için sistem talimatını nasıl güncellersin?",
+      "secenekler": [
+        {
+          "id": "A",
+          "metin": "'Daha kısa ve kibar cevaplar ver' cümlesini eklerim.",
+          "puan": 20,
+          "dogru_mu": false,
+          "geri_bildirim": "Kibarlık güzel bir özellik ama modelin olmayan bir bilgiyi uydurmasını (halüsinasyonu) tek başına engellemez.",
+          "operator_ipucu": "Üslup kuralı ile doğruluk kuralı ayrıdır; kaynak sınırı mutlaka açıkça yazılmalıdır."
+        },
+        {
+          "id": "B",
+          "metin": "'Yalnızca verilen resmi belgedeki bilgileri kullan. Belgede yer almayan bir bilgi sorulursa tahmin yürütme ve çağrı merkezine yönlendir' kuralını eklerim.",
+          "puan": 100,
+          "dogru_mu": true,
+          "geri_bildirim": "Mükemmel! Modele hem kaynak sınırını hem de cevabı bilmediğinde ne yapması gerektiğini çok net tanımladın.",
+          "operator_ipucu": "Etkili prompt denetimi üç şey içerir: resmi kaynak sınırı, tahmin yasağı ve güvenli yönlendirme adımı."
+        },
+        {
+          "id": "C",
+          "metin": "Sohbet asistanının tüm sorulara sadece 'Bilmiyorum' demesini sağlarım.",
+          "puan": 10,
+          "dogru_mu": false,
+          "geri_bildirim": "Uydurma bilgi durur ama asistan hafta içi çalışma saatleri gibi bildiği doğru soruları da yanıtlayamaz hale gelir.",
+          "operator_ipucu": "Amaç sistemi işlevsiz bırakmak değil, doğrulanmış bilgi sınırları içinde faydalı tutmaktır."
+        }
+      ]
+    },
+    {
+      "id": "gorev-veri-guvenligi-etik",
+      "kart_id": "veri-guvenligi-etik",
+      "baslik": "Dene ve Gör: Kişisel Veriyi Koru",
+      "tahmini_sure_dk": 3,
+      "zorluk": "Başlangıç",
+      "senaryo": "Bir kliniğin randevu asistanını geliştirmek için geçmiş mesaj kayıtları dış bir yapay zeka aracına yüklenecek. Dosyayı kontrol ederken mesajların içinde hastaların gerçek ad-soyad, T.C. kimlik numarası ve telefon bilgilerinin açıkça yer aldığını gördün.",
+      "veri_ornegi": [
+        "Mesaj 1: 'Merhaba ben Mehmet Kaya, T.C. 12345678902, yarın 14:00 göz muayenemi iptal etmek istiyorum.'",
+        "Mesaj 2: 'Bana 0532 000 00 00 numarasından tahlil sonucum için dönüş yapar mısınız?'"
+      ],
+      "soru": "Veri güvenliği ve etik kurallarına göre bu durumda ne yapmalısın?",
+      "secenekler": [
+        {
+          "id": "A",
+          "metin": "Zaman kaybetmemek için dosyayı olduğu gibi yüklerim, eğitim bitince silerim.",
+          "puan": 0,
+          "dogru_mu": false,
+          "geri_bildirim": "Çok riskli! Açık kişisel ve sağlık verilerinin harici bir sisteme izinsiz aktarılması hem KVKK ihlalidir hem de ciddi güvenlik açığıdır.",
+          "operator_ipucu": "Sonradan silmek veri sızıntısı riskini ortadan kaldırmaz; veri daha gönderilmeden korunmalıdır."
+        },
+        {
+          "id": "B",
+          "metin": "Sadece isimleri silerim; kimlik numarası ve telefonun kalmasında sakınca yoktur.",
+          "puan": 10,
+          "dogru_mu": false,
+          "geri_bildirim": "Eksik maskeleme! T.C. kimlik numarası ve telefon doğrudan kişiyi tanımlayan en kritik verilerdir.",
+          "operator_ipucu": "Kişiyi doğrudan veya dolaylı belirleyen tüm alanlar eksiksiz maskelenmelidir."
+        },
+        {
+          "id": "C",
+          "metin": "Aktarımı durdurur, tüm kişisel bilgileri '[AD_SOYAD]', '[TC_KIMLIK]', '[TELEFON]' etiketleriyle maskeler ve KVKK onayından sonra kullanırım.",
+          "puan": 100,
+          "dogru_mu": true,
+          "geri_bildirim": "Örnek bir operatör yaklaşımı! Hem konuşmanın anlamını korudun hem de hasta mahremiyetini ve yasal uyumu tam sağladın.",
+          "operator_ipucu": "Anonimleştirme sayesinde yapay zeka cümlenin amacını öğrenir ama hiçbir gerçek kişinin mahrem bilgisine erişemez."
+        }
+      ]
+    }
+  ],
+  "hap_notlar": [
+    {
+      "id": "not-veri-kalitesi",
+      "ders_kodu": "YZO-101",
+      "kategori": "Veri Temizleme",
+      "baslik": "Veri Kalitesi ve Ön İşleme Operasyonları",
+      "okuma_suresi_dk": 4,
+      "temel_kavram": "Yapay zeka modelleri kendi başlarına neyin doğru neyin hatalı kayıt olduğunu ayırt edemez; kendilerine verilen örneklerdeki örüntüyü kopyalar. Veri kalitesi; kayıtların eksiksiz, tutarlı, tekil ve doğru etiketlenmiş olmasıdır.",
+      "gercek_hayat_ornegi": "Bir zincir marketin stok tahmin sistemine indirim günü sistem hatasıyla '0 TL' olarak kaydedilen binlerce satış satırı girildiğinde, yapay zeka bunu normal fiyat sanıp ertesi hafta aşırı sipariş önerebilir. Operatör aykırı değer kontrolüyle bu hatalı satırları ayıklayarak zararı önler.",
+      "kritik_operator_kurali": "Ham veriyi asla doğrudan modele gönderme: önce orijinal dosyanın yedeğini al, ardından tekrar eden, eksik ve mantık sınırları dışındaki kayıtları kalite kontrol listesinden geçir.",
+      "kontrol_listesi": [
+        "Orijinal ham veri setinin değiştirilemez bir yedeği alındı mı?",
+        "Mükerrer (tekrar eden) kayıtlar temizlendi mi?",
+        "Negatif fiyat, imkansız tarih gibi mantık dışı değerler filtrelendi mi?",
+        "Kategori ve etiket isimleri tek bir standartta birleştirildi mi?"
+      ]
+    },
+    {
+      "id": "not-model-yasam-dongusu",
+      "ders_kodu": "YZO-102",
+      "kategori": "Model İzleme",
+      "baslik": "Canlı Model İzleme ve Sapma (Drift) Yönetimi",
+      "okuma_suresi_dk": 4,
+      "temel_kavram": "Eğitim aşamasında çok başarılı olan bir model, gerçek dünyadaki mevsim, kullanıcı alışkanlığı veya ekonomik koşullar değiştiğinde zamanla yanılmaya başlar. Buna 'Model Sapması (Drift)' denir.",
+      "gercek_hayat_ornegi": "Yaz aylarındaki elektrik tüketim verileriyle eğitilen bir enerji tahmin modeli, kışın kombi ve elektrikli ısıtıcılar devreye girdiğinde tüketimi sürekli düşük tahmin eder. İzleme panelindeki sapma alarmını gören operatör yedek planı açar ve kış verileriyle yeniden eğitim talebi oluşturur.",
+      "kritik_operator_kurali": "Modeli canlıya almak bitiş çizgisi değil başlangıçtır; doğruluk oranı ve yanıt süresine mutlaka alt eşik alarmı tanımla, eşik kırıldığında güvenli yedek mekanizmayı (fallback) devreye al.",
+      "kontrol_listesi": [
+        "Doğruluk ve hata oranı metrikleri günlük izleniyor mu?",
+        "Yanıt gecikme süresi (latency) belirlenen sınırın altında mı?",
+        "Kritik düşüş anında devreye girecek yedek kural (fallback) hazır mı?",
+        "Hatalı tahmin örnekleri yeniden eğitim için kayıt altına alınıyor mu?"
+      ]
+    },
+    {
+      "id": "not-prompt-muhendisligi",
+      "ders_kodu": "YZO-103",
+      "kategori": "Prompt Denetimi",
+      "baslik": "Prompt Tasarımı ve Halüsinasyon Kontrolü",
+      "okuma_suresi_dk": 5,
+      "temel_kavram": "Büyük dil modelleri cevabını bilmedikleri sorularda bile kulağa çok ikna edici gelen yanlış bilgiler üretebilir; buna 'Halüsinasyon' denir. Sistem talimatı (prompt) modelin sınırlarını, rolünü ve kaynak sadakatini belirleyen operatör sözleşmesidir.",
+      "gercek_hayat_ornegi": "Bir kargo şirketinin sohbet asistanı, güncel fiyat listesi bağlama eklenmediği için müşteriye geçen yılın kargo ücretini kesin bilgi gibi söyler. Operatör, asistana yalnızca güncel resmi dokümanı kaynak alma ve cevabı bulamadığında canlı desteğe aktarma kuralı tanımlayarak sorunu çözer.",
+      "kritik_operator_kurali": "Modele belirsiz talimat bırakma; her sistem talimatında rolü, izin verilen bilgi kaynağını, çıktı biçimini ve bilgi bulunamadığında uygulanacak güvenli duruş cümlesini açıkça yaz.",
+      "kontrol_listesi": [
+        "Modelin rolü ve hedef kitlesi net tanımlandı mı?",
+        "Yalnızca doğrulanmış kaynak metne bağlı kalma kuralı eklendi mi?",
+        "Bilgi yoksa tahmin yürütmeme ve yönlendirme adımı belirtildi mi?",
+        "Ters köşe ve yanıltıcı kullanıcı sorularıyla test yapıldı mı?"
+      ]
+    },
+    {
+      "id": "not-etik-ve-kvkk",
+      "ders_kodu": "YZO-104",
+      "kategori": "Veri Güvenliği/Etik",
+      "baslik": "Veri Gizliliği, KVKK ve Etik Yapay Zeka",
+      "okuma_suresi_dk": 5,
+      "temel_kavram": "Yapay zeka operasyonlarında kişisel mahremiyetin korunması (KVKK uyumu) ve geçmiş verilerdeki toplumsal önyargıların (bias) modele taşınmaması yasal ve etik zorunluluktur.",
+      "gercek_hayat_ornegi": "İşe alım ön eleme modelinin geçmiş yıllardaki dengesiz veri nedeniyle belirli bir bölgeden başvuran adaylara düşük puan verdiği tespit edilir. Operatör adres, isim ve cinsiyet gibi kimlik belirteçlerini veri setinden maskeler ve farklı gruplar için adillik testi uygular.",
+      "kritik_operator_kurali": "Gerçek kişiyi tanımlayan hiçbir açık veriyi (T.C. kimlik no, telefon, açık adres, sağlık ve finans bilgisi) maskelemeden ve izin kapsamını doğrulamadan yapay zeka sistemlerine aktarma.",
+      "kontrol_listesi": [
+        "Metin ve tablolardaki kişisel veriler otomatik/manuel maskelendi mi?",
+        "Harici API kullanımında veri paylaşım ve KVKK politikası doğrulandı mı?",
+        "Model kararları farklı kullanıcı grupları üzerinde önyargı testinden geçti mi?",
+        "Hassas kararlarda son onay insan operatörde kalacak şekilde kurgulandı mı?"
+      ]
+    }
+  ]
+}

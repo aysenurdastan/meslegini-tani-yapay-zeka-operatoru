@@ -4,7 +4,7 @@
 
 - [x] **Faz 0:** Proje İskeleti, Kurallar ve İzole Faz Planlaması (`AGENTS.md`, `.agent/rules/`, `docs/fazlar/`)
 - [x] **Faz 1:** Veritabanı, Güvenlik Çekirdeği ve Kimlik Doğrulama — [faz01_veritabani_ve_auth.md](./fazlar/faz01_veritabani_ve_auth.md)
-- [ ] **Faz 2:** Keşif İçeriği, Mini Görevler ve Hap Ders Notları API — [faz02_icerik_ve_hap_notlar.md](./fazlar/faz02_icerik_ve_hap_notlar.md)
+- [x] **Faz 2:** Keşif İçeriği, Mini Görevler ve Hap Ders Notları API — [faz02_icerik_ve_hap_notlar.md](./fazlar/faz02_icerik_ve_hap_notlar.md)
 - [ ] **Faz 3:** Gemini API Kriz Simülatörü ve 3 Kademeli İpucu Motoru — [faz03_gemini_kriz_motoru.md](./fazlar/faz03_gemini_kriz_motoru.md)
 - [ ] **Faz 4:** Keras/TensorFlow MLP Uzmanlık Tahmin Modeli ve API Entegrasyonu — [faz04_mlp_derin_ogrenme.md](./fazlar/faz04_mlp_derin_ogrenme.md)
 - [ ] **Faz 5:** Frontend İskeleti, Tema, Auth Akışı ve İki Kapılı Ana Sayfa — [faz05_frontend_iskelet_ve_auth.md](./fazlar/faz05_frontend_iskelet_ve_auth.md)
