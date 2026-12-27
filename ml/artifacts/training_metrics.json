@@ -1,0 +1,10 @@
+{
+  "val_accuracy": 0.956,
+  "val_loss": 0.1805,
+  "test_accuracy": 0.9573,
+  "test_loss": 0.1633,
+  "epochs_trained": 13,
+  "total_samples": 5000,
+  "num_classes": 5,
+  "sklearn_test_accuracy": 0.9573
+}

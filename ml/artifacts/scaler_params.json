@@ -1,0 +1,23 @@
+{
+  "feature_names": [
+    "veri_kalitesi",
+    "model_izleme",
+    "prompt_muhendisligi",
+    "etik_guvenlik",
+    "ipucu_kullanim_orani"
+  ],
+  "mean": [
+    69.719582,
+    69.530418,
+    69.487114,
+    69.573265,
+    0.432522
+  ],
+  "std": [
+    18.205437,
+    18.290962,
+    18.450174,
+    18.214897,
+    0.280023
+  ]
+}

@@ -14,11 +14,11 @@ Kullanıcının 4 temel yetkinlik puanı ve simülasyon karar metriklerine göre
 - `backend/app/main.py`
 
 ## Adım Adım Görevler
-- [ ] `ml/generate_dataset.py` ile operatör yetkinlik vektörlerini (Veri Kalitesi, Model İzleme, Prompt Mühendisliği, Etik/Güvenlik, İpucu Kullanım Oranı) ve hedef uzmanlık sınıflarını içeren dengeli sentetik veri seti üret.
-- [ ] `ml/train_mlp.py` içinde Keras `Sequential` / Functional API ile MLP mimarisini (Dense, BatchNormalization/Dropout, Softmax) kur, eğit ve doğruluk metriklerini raporla.
-- [ ] Eğitilen modeli (`role_mlp.keras`), normalizasyon parametrelerini ve sınıf etiketlerini `ml/artifacts/` altına kaydet.
-- [ ] Backend açılışında modeli belleğe tek sefer yükleyen (`lifespan`) `mlp_service.py` tahmin servisini yaz.
-- [ ] Kullanıcının güncel puanlarıyla olasılık dağılımı ve önerilen uzmanlık rolünü döndüren `/api/tahmin/uzmanlik` ucunu oluştur.
+- [x] `ml/generate_dataset.py` ile operatör yetkinlik vektörlerini (Veri Kalitesi, Model İzleme, Prompt Mühendisliği, Etik/Güvenlik, İpucu Kullanım Oranı) ve hedef uzmanlık sınıflarını içeren dengeli sentetik veri seti üret.
+- [x] `ml/train_mlp.py` içinde Keras `Sequential` / Functional API ile MLP mimarisini (Dense, BatchNormalization/Dropout, Softmax) kur, eğit ve doğruluk metriklerini raporla.
+- [x] Eğitilen modeli (`role_mlp.keras`), normalizasyon parametrelerini ve sınıf etiketlerini `ml/artifacts/` altına kaydet.
+- [x] Backend açılışında modeli belleğe tek sefer yükleyen (`lifespan`) `mlp_service.py` tahmin servisini yaz.
+- [x] Kullanıcının güncel puanlarıyla olasılık dağılımı ve önerilen uzmanlık rolünü döndüren `/api/tahmin/uzmanlik` ucunu oluştur.
 
 ## Doğrulama/Test Kriteri
 - MLP eğitim betiği `%85+` doğrulama başarımıyla modeli kaydetmeli ve `/api/tahmin/uzmanlik` ucu geçerli olasılık yüzdeleriyle uzmanlık rolü döndürmeli.

@@ -1,0 +1,66 @@
+{
+  "feature_names": [
+    "veri_kalitesi",
+    "model_izleme",
+    "prompt_muhendisligi",
+    "etik_guvenlik",
+    "ipucu_kullanim_orani"
+  ],
+  "classes": {
+    "0": {
+      "id": 0,
+      "code": "veri_uzmani",
+      "role_name": "Veri Kalitesi ve Hazırlık Uzmanı",
+      "description": "Veri temizleme, etiket doğrulama ve bozuk veri karantinası adımlarında yüksek doğrulukla çalışan veri hattı uzmanlığıdır.",
+      "focus_areas": [
+        "Otomatik veri kalite kontrolleri ve anomali tespiti",
+        "Eğitim verisi tekilleştirme ve şema doğrulama",
+        "Etiket tutarlılığı ve veri versiyonlama"
+      ]
+    },
+    "1": {
+      "id": 1,
+      "code": "model_izleme_operatoru",
+      "role_name": "Model İzleme ve MLOps Operatörü",
+      "description": "Canlı sistemlerde performans düşüşü (drift), gecikme artışları ve güvenli geri dönüş (rollback) süreçlerini yöneten operasyon uzmanlığıdır.",
+      "focus_areas": [
+        "Canlı doğruluk ve veri sapması (drift) panelleri",
+        "Yedek kural (fallback) ve sürüm geri alma prosedürleri",
+        "Yanıt süresi (latency) ve servis sürekliliği takibi"
+      ]
+    },
+    "2": {
+      "id": 2,
+      "code": "prompt_uzmani",
+      "role_name": "Prompt ve Yanıt Kalite Uzmanı",
+      "description": "Üretken yapay zeka sistemlerinde net yönerge tasarımı, halüsinasyon önleme ve kurum diline uygun yanıt denetiminde öne çıkan uzmanlıktır.",
+      "focus_areas": [
+        "Sistem talimatı (system prompt) sınırlandırma teknikleri",
+        "Halüsinasyon ve kaynak doğrulama testleri",
+        "Prompt enjeksiyonuna karşı girdi/çıktı filtreleme"
+      ]
+    },
+    "3": {
+      "id": 3,
+      "code": "etik_guvenlik_denetcisi",
+      "role_name": "Yapay Zeka Etik ve Güvenlik Denetçisi",
+      "description": "Kişisel verilerin korunması (KVKK), veri maskeleme, önyargı analizi ve güvenli yapay zeka uyumluluğunda uzmanlaşmış roldür.",
+      "focus_areas": [
+        "Kişisel veri (PII) maskeleme ve KVKK denetimi",
+        "Algoritmik adillik ve önyargı (bias) testleri",
+        "Güvenlik günlükleri ve erişim sınırları kontrolü"
+      ]
+    },
+    "4": {
+      "id": 4,
+      "code": "kidemli_kriz_operatoru",
+      "role_name": "Kıdemli Kriz ve Otonom Sistem Operatörü",
+      "description": "Dört temel operatörlük boyutunda dengeli yüksek başarı gösteren ve düşük ipucu bağımlılığıyla karmaşık krizleri bağımsız çözen lider roldür.",
+      "focus_areas": [
+        "Çok boyutlu üretim krizlerinde uçtan uca kök neden analizi",
+        "Bağımsız olay müdahalesi ve operasyonel liderlik",
+        "Veri, model, prompt ve güvenlik katmanları arası koordinasyon"
+      ]
+    }
+  }
+}
