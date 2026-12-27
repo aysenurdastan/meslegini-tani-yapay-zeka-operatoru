@@ -16,11 +16,11 @@ React + Vite + Tailwind CSS tabanlı modern, mobil uyumlu, koyu/aydınlık tema 
 - `frontend/src/App.jsx`
 
 ## Adım Adım Görevler
-- [ ] `frontend/` altında React + Vite + Tailwind CSS kurulumunu ve yönlendirme (`react-router-dom`) yapısını hazırla.
-- [ ] Koyu/aydınlık (dark/light) tema geçişini yöneten `ThemeContext` ve duyarlı `Navbar` bileşenini oluştur.
-- [ ] Access/Refresh token yönetimini otomatik yapan güvenli `api/client.js` ve `AuthContext` katmanını yaz.
-- [ ] Kullanıcı dostu doğrulama mesajlarına sahip Giriş ve Kayıt sayfalarını oluştur.
-- [ ] **1. Kapı: Keşif Modu (Bölümü Tanı)** ve **2. Kapı: Öğrenci Yol Arkadaşı Modu** seçimini net biçimde sunan modern İki Kapılı Ana Sayfayı (`HomePage`) tasarla.
+- [x] `frontend/` altında React + Vite + Tailwind CSS kurulumunu ve yönlendirme (`react-router-dom`) yapısını hazırla.
+- [x] Koyu/aydınlık (dark/light) tema geçişini yöneten `ThemeContext` ve duyarlı `Navbar` bileşenini oluştur.
+- [x] Access/Refresh token yönetimini otomatik yapan güvenli `api/client.js` ve `AuthContext` katmanını yaz.
+- [x] Kullanıcı dostu doğrulama mesajlarına sahip Giriş ve Kayıt sayfalarını oluştur.
+- [x] **1. Kapı: Keşif Modu (Bölümü Tanı)** ve **2. Kapı: Öğrenci Yol Arkadaşı Modu** seçimini net biçimde sunan modern İki Kapılı Ana Sayfayı (`HomePage`) tasarla.
 
 ## Doğrulama/Test Kriteri
 - Frontend geliştirme sunucusu hatasız çalışmalı, tema geçişi yapılabilmeli, kayıt/giriş işlemleri backend ile konuşup oturumu korumalı.
