@@ -13,6 +13,7 @@ import {
   UserPlus,
 } from "lucide-react";
 import { useAuth } from "../context/AuthContext.jsx";
+import BrandLogo from "../components/BrandLogo.jsx";
 
 const EMAIL_REGEX = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/;
 const UNSAFE_TAG_REGEX = /[<>]/;
@@ -39,7 +40,6 @@ export default function RegisterPage() {
     }
   }, [isAuthenticated, navigate, targetPath]);
 
-  // Backend Pydantic v2 şifre kurallarıyla birebir uyumlu canlı kontrol
   const passwordChecks = useMemo(() => {
     const byteLength = new TextEncoder().encode(password).length;
     return [
@@ -119,23 +119,26 @@ export default function RegisterPage() {
 
   return (
     <div className="mx-auto flex min-h-[calc(100vh-8rem)] max-w-md flex-col justify-center px-4 py-10">
-      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-8">
+      <div className="rounded-3xl border border-slate-200/90 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-8">
         <div className="mb-6">
-          <span className="inline-flex items-center rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300">
-            Yeni Öğrenci Kaydı
-          </span>
-          <h1 className="mt-3 text-2xl font-bold text-slate-900 dark:text-white">
+          <div className="flex items-center gap-3">
+            <BrandLogo />
+            <span className="inline-flex items-center rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300">
+              Yeni Öğrenci Kaydı
+            </span>
+          </div>
+          <h1 className="mt-4 text-2xl font-extrabold text-slate-900 dark:text-white">
             Yol Arkadaşı Hesabı Oluştur
           </h1>
           <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400">
-            Kriz simülasyonu ilerlemeni kaydetmek ve MLP uzmanlık tahmini almak için ücretsiz kayıt ol.
+            İlerlemeni kaydetmek ve uzmanlık tahmini almak için ücretsiz kayıt ol.
           </p>
         </div>
 
         {error && (
           <div
             role="alert"
-            className="mb-5 rounded-xl border border-rose-200 bg-rose-50 p-3.5 text-sm text-rose-700 dark:border-rose-500/30 dark:bg-rose-500/10 dark:text-rose-300"
+            className="mb-5 rounded-2xl border border-rose-200 bg-rose-50 p-3.5 text-sm text-rose-700 dark:border-rose-500/30 dark:bg-rose-500/10 dark:text-rose-300"
           >
             <div className="flex items-start gap-2.5">
               <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
@@ -226,14 +229,13 @@ export default function RegisterPage() {
               </button>
             </div>
 
-            {/* Canlı Şifre Kural Göstergesi */}
             <ul className="mt-2.5 grid grid-cols-1 gap-1 text-xs sm:grid-cols-2">
               {passwordChecks.map((rule) => (
                 <li
                   key={rule.id}
                   className={`flex items-center gap-1.5 ${
                     rule.valid
-                      ? "text-emerald-600 dark:text-emerald-400"
+                      ? "text-teal-600 dark:text-teal-400"
                       : "text-slate-500 dark:text-slate-400"
                   }`}
                 >

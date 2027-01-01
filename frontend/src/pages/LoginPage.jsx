@@ -11,6 +11,7 @@ import {
   Mail,
 } from "lucide-react";
 import { useAuth } from "../context/AuthContext.jsx";
+import BrandLogo from "../components/BrandLogo.jsx";
 
 const EMAIL_REGEX = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/;
 
@@ -71,23 +72,26 @@ export default function LoginPage() {
 
   return (
     <div className="mx-auto flex min-h-[calc(100vh-8rem)] max-w-md flex-col justify-center px-4 py-10">
-      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-8">
+      <div className="rounded-3xl border border-slate-200/90 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-8">
         <div className="mb-6">
-          <span className="inline-flex items-center rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300">
-            2. Kapı • Öğrenci Yol Arkadaşı
-          </span>
-          <h1 className="mt-3 text-2xl font-bold text-slate-900 dark:text-white">
-            Operatör Hesabına Giriş Yap
+          <div className="flex items-center gap-3">
+            <BrandLogo />
+            <span className="inline-flex items-center rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300">
+              2. Kapı • Öğrenci Yol Arkadaşı
+            </span>
+          </div>
+          <h1 className="mt-4 text-2xl font-extrabold text-slate-900 dark:text-white">
+            Hesabına Giriş Yap
           </h1>
           <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400">
-            Hap ders notları, Gemini kriz simülasyonları ve MLP uzmanlık karnene erişmek için oturum aç.
+            Hap ders notları, vaka simülasyonları ve uzmanlık karnene erişmek için oturum aç.
           </p>
         </div>
 
         {error && (
           <div
             role="alert"
-            className="mb-5 flex items-start gap-2.5 rounded-xl border border-rose-200 bg-rose-50 p-3.5 text-sm text-rose-700 dark:border-rose-500/30 dark:bg-rose-500/10 dark:text-rose-300"
+            className="mb-5 flex items-start gap-2.5 rounded-2xl border border-rose-200 bg-rose-50 p-3.5 text-sm text-rose-700 dark:border-rose-500/30 dark:bg-rose-500/10 dark:text-rose-300"
           >
             <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
             <span>{error}</span>
@@ -179,13 +183,13 @@ export default function LoginPage() {
           </Link>
         </p>
 
-        <div className="mt-6 border-t border-slate-200 pt-4 dark:border-slate-800">
+        <div className="mt-6 border-t border-slate-200/80 pt-4 dark:border-slate-800">
           <Link
             to="/kesif"
             className="flex items-center justify-center gap-2 rounded-xl bg-slate-50 px-3 py-2 text-xs font-medium text-slate-700 transition hover:bg-slate-100 dark:bg-slate-800/60 dark:text-slate-300 dark:hover:bg-slate-800"
           >
-            <Compass className="h-4 w-4 text-cyan-600 dark:text-cyan-400" />
-            Üye olmadan önce 1. Kapı (Keşif Modu) ile bölümü tanı
+            <Compass className="h-4 w-4 text-teal-600 dark:text-teal-400" />
+            Üye olmadan önce Keşif Modu ile bölümü tanı
           </Link>
         </div>
       </div>

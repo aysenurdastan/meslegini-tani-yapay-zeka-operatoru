@@ -11,10 +11,10 @@ Mesleği hiç bilmeyen adayların jargonsuz biçimde Yapay Zeka Operatörlüğü
 - `frontend/src/App.jsx`
 
 ## Adım Adım Görevler
-- [ ] `/api/icerik/kesif-kartlari` verisini çeken "Yapay Zeka Operatörlüğü Nedir?" giriş bölümü ve 4 somut iş kartı (`JobCard`) bileşenini oluştur.
-- [ ] Veri Temizleme, Model İzleme, Prompt Denetimi ve Veri Güvenliği/Etik için sıfır kodlu etkileşimli **"Dene ve Gör"** mini görev arayüzünü (`TryAndSeeModal`) geliştir.
-- [ ] Mini görev tamamlandığında anında sade Türkçe geri bildirim ve "Sen bu görevi yaparken bir YZ Operatörü gibi düşündün!" özet rozetini (`DiscoverySummary`) göster.
-- [ ] Giriş yapmış kullanıcılarda tamamlanan mini görev ilerlemesini backend'e kaydet; misafir kullanıcılara kayıt olmaya davet eden yumuşak yönlendirme ekle.
+- [x] `/api/icerik/kesif-kartlari` verisini çeken "Yapay Zeka Operatörlüğü Nedir?" giriş bölümü ve 4 somut iş kartı (`JobCard`) bileşenini oluştur.
+- [x] Veri Temizleme, Model İzleme, Prompt Denetimi ve Veri Güvenliği/Etik için sıfır kodlu etkileşimli **"Dene ve Gör"** mini görev arayüzünü (`TryAndSeeModal`) geliştir.
+- [x] Mini görev tamamlandığında anında sade Türkçe geri bildirim ve "Sen bu görevi yaparken bir YZ Operatörü gibi düşündün!" özet rozetini (`DiscoverySummary`) göster.
+- [x] Giriş yapmış kullanıcılarda tamamlanan mini görev ilerlemesini backend'e kaydet; misafir kullanıcılara kayıt olmaya davet eden yumuşak yönlendirme ekle.
 
 ## Doğrulama/Test Kriteri
 - Misafir veya kayıtlı bir kullanıcı 4 iş kartını inceleyebilmeli ve 3 dakikalık mini görevleri sıfır kodla baştan sona etkileşimli olarak tamamlayabilmeli.

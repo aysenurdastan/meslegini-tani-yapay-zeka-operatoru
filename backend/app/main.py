@@ -15,6 +15,7 @@ from app.core.limiter import limiter, rate_limit_exceeded_handler
 from app.db.database import Base, engine
 from app.routers.auth import router as auth_router
 from app.routers.content import router as content_router
+from app.routers.fun import router as fun_router
 from app.routers.prediction import router as prediction_router
 from app.routers.simulation import router as simulation_router
 from app.services.content_service import load_content_dataset
@@ -83,6 +84,7 @@ async def unhandled_exception_handler(request: Request, exc: Exception) -> JSONR
 
 app.include_router(auth_router)
 app.include_router(content_router)
+app.include_router(fun_router)
 app.include_router(simulation_router)
 app.include_router(prediction_router)
 

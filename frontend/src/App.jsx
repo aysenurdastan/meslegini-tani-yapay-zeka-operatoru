@@ -1,73 +1,62 @@
 import React from "react";
 import { Link, Route, Routes } from "react-router-dom";
-import { ArrowLeft, Compass, GraduationCap, ShieldCheck } from "lucide-react";
+import {
+  ArrowLeft,
+  Gamepad2,
+  GraduationCap,
+  ShieldCheck,
+} from "lucide-react";
 import Navbar from "./components/Navbar.jsx";
 import ProtectedRoute from "./components/ProtectedRoute.jsx";
 import HomePage from "./pages/HomePage.jsx";
 import LoginPage from "./pages/LoginPage.jsx";
 import RegisterPage from "./pages/RegisterPage.jsx";
+import FunModePage from "./pages/FunModePage.jsx";
+import ExplorePage from "./pages/ExplorePage.jsx";
 import { useAuth } from "./context/AuthContext.jsx";
-
-function DiscoveryGatePlaceholder() {
-  return (
-    <div className="mx-auto max-w-2xl px-4 py-14">
-      <div className="rounded-3xl border border-cyan-200 bg-white p-8 shadow-sm dark:border-cyan-500/30 dark:bg-slate-900">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-cyan-50 px-3 py-1 text-xs font-bold text-cyan-700 dark:bg-cyan-500/15 dark:text-cyan-300">
-          <Compass className="h-3.5 w-3.5" />
-          1. Kapı • Keşif Modu
-        </span>
-        <h1 className="mt-4 text-2xl font-bold text-slate-900 dark:text-white">
-          Keşif Modu Girişi Hazır
-        </h1>
-        <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-          Meslek kartları ve sıfır kodlu &ldquo;Dene ve Gör&rdquo; mini simülasyon arayüzü
-          bir sonraki fazda (Faz 6) bu rota üzerinde açılacaktır.
-        </p>
-        <Link
-          to="/"
-          className="mt-6 inline-flex items-center gap-2 rounded-xl bg-slate-100 px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
-        >
-          <ArrowLeft className="h-4 w-4" />
-          İki Kapılı Ana Sayfaya Dön
-        </Link>
-      </div>
-    </div>
-  );
-}
 
 function StudentGatePlaceholder() {
   const { user } = useAuth();
 
   return (
     <div className="mx-auto max-w-2xl px-4 py-14">
-      <div className="rounded-3xl border border-indigo-200 bg-white p-8 shadow-sm dark:border-indigo-500/30 dark:bg-slate-900">
+      <div className="rounded-3xl border border-indigo-200/90 bg-white p-8 shadow-sm dark:border-indigo-500/25 dark:bg-slate-900">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-50 px-3 py-1 text-xs font-bold text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300">
             <GraduationCap className="h-3.5 w-3.5" />
             2. Kapı • Öğrenci Yol Arkadaşı
           </span>
-          <span className="inline-flex items-center gap-1 text-xs font-medium text-emerald-600 dark:text-emerald-400">
+          <span className="inline-flex items-center gap-1 text-xs font-semibold text-teal-600 dark:text-teal-400">
             <ShieldCheck className="h-4 w-4" />
-            JWT Oturumu Doğrulandı
+            Oturum Doğrulandı
           </span>
         </div>
 
-        <h1 className="mt-4 text-2xl font-bold text-slate-900 dark:text-white">
+        <h1 className="mt-4 text-2xl font-extrabold text-slate-900 dark:text-white">
           Hoş geldin, {user?.full_name}
         </h1>
         <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-          Korumalı öğrenci oturumun aktif ({user?.email}). Hap ders notları,
-          kriz simülatörü ve MLP operatör karnesi ekranları Faz 7 ve Faz 8
+          Öğrenci oturumun aktif ({user?.email}). Hap ders notları, vaka
+          simülatörü ve MLP operatör karnesi ekranları Faz 7 ve Faz 8
           kapsamında bu panelde yer alacaktır.
         </p>
 
-        <Link
-          to="/"
-          className="mt-6 inline-flex items-center gap-2 rounded-xl bg-slate-100 px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
-        >
-          <ArrowLeft className="h-4 w-4" />
-          İki Kapılı Ana Sayfaya Dön
-        </Link>
+        <div className="mt-6 flex flex-wrap gap-3">
+          <Link
+            to="/"
+            className="inline-flex items-center gap-2 rounded-xl bg-slate-100 px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
+          >
+            <ArrowLeft className="h-4 w-4" />
+            Ana Sayfaya Dön
+          </Link>
+          <Link
+            to="/eglence"
+            className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 to-teal-500 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:brightness-105"
+          >
+            <Gamepad2 className="h-4 w-4" />
+            Mini Oyunları Dene
+          </Link>
+        </div>
       </div>
     </div>
   );
@@ -80,7 +69,7 @@ function NotFoundPage() {
         Sayfa Bulunamadı
       </h1>
       <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-        Aradığınız adres mevcut değil veya taşınmış olabilir.
+        Aradığınız sayfa mevcut değil veya taşınmış olabilir.
       </p>
       <Link
         to="/"
@@ -95,14 +84,15 @@ function NotFoundPage() {
 
 export default function App() {
   return (
-    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900 transition-colors dark:bg-slate-950 dark:text-slate-100">
+    <div className="bg-studio-dots flex min-h-screen flex-col bg-[#F8FAFC] text-slate-900 transition-colors dark:bg-[#0B1020] dark:text-slate-100">
       <Navbar />
       <main className="flex-1">
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/giris" element={<LoginPage />} />
           <Route path="/kayit" element={<RegisterPage />} />
-          <Route path="/kesif" element={<DiscoveryGatePlaceholder />} />
+          <Route path="/kesif" element={<ExplorePage />} />
+          <Route path="/eglence" element={<FunModePage />} />
           <Route
             path="/ogrenci"
             element={
@@ -114,8 +104,8 @@ export default function App() {
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>
-      <footer className="border-t border-slate-200/80 py-5 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
-        Mesleğini Tanı: Yapay Zeka Operatörü — Güvenli ve Modüler Eğitim Platformu
+      <footer className="border-t border-slate-200/70 bg-white/60 py-5 text-center text-xs text-slate-500 backdrop-blur dark:border-slate-800/80 dark:bg-[#0B1020]/80 dark:text-slate-400">
+        Mesleğini Tanı: Yapay Zeka Operatörü — Her Yaşa Uygun Modern Eğitim ve Deneyim Platformu
       </footer>
     </div>
   );
